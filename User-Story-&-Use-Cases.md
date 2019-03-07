@@ -1,11 +1,9 @@
-# Slack New Channel Reminder App
-
-## User story
+# User story
 Some users may be missing out on the opportunity to contribute to a Slack group and this is an app that will help keep these users involved and build the community.
 
 When new channels are created the user may be initially informed (either manually or via another automation), but then they might get distracted and forget to join the ones they are interested in, missing out on the opportunity to contribute.
 A Slack plugin that reminds users about new channels that they are missing out on would maximise user engagement and help build the community.
-## Use cases
+# Use cases
 Once the app is installed all users shall receive future reminders about new channels by default
 User is periodically informed about new channels they haven’t joined since last reminder
 A Slack user misses the creation of a new channel and the associated discussions.
@@ -25,14 +23,14 @@ After the user has disabled reminders he might change his mind and want to enabl
 The user enters the user feature settings and re-enables the reminders.
 The app will then immediately send a reminder of any new channels created since the last reminder was sent and continue the normal monitoring process.
 
-Admin Settings
+# Admin Settings
 Reminder period
 
-IFTTT integration
+# IFTTT integration
 
-Examples
-Reminder email
+# Examples
 
+Reminder email
 
 Subject: Basingstoke Tech Scene Slack group - 3 new channels you are missing conversation in
 
@@ -52,7 +50,7 @@ Menu short-cuts
 	[Disable notifications about new channels]
 
 Settings menu
-Enable notifications about new channels [x]
-Automatically join all future new channels [  ]
+* Enable notifications about new channels [x]
+* Automatically join all future new channels [  ]
 
 

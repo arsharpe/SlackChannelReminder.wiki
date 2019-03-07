@@ -13,11 +13,15 @@ view the contents of a channel not joined
 * to join a listed channel
 * to join all listed new channels
 * to disable future notifications
-To user shall be able to disable future channel reminders
+
+The user shall be able to disable future channel reminders.
+
 Over time the slack user receives several reminders as new channels are created and no longers wants to receive more reminders
+
 The user shall be able to disable future reminders by either
 * By clicking on a link in the reminder email or
 * By entering the feature settings and disabling notification
+
 To be able to configure future channel reminders
 After the user has disabled reminders he might change his mind and want to enable reminders.
 The user enters the user feature settings and re-enables the reminders.
@@ -52,5 +56,3 @@ Menu short-cuts
 Settings menu
 * Enable notifications about new channels [x]
 * Automatically join all future new channels [  ]
-
-

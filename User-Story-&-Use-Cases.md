@@ -2,11 +2,16 @@
 Some users may be missing out on the opportunity to contribute to a Slack group and this is an app that will help keep these users involved and build the community.
 
 When new channels are created the user may be initially informed (either manually or via another automation), but then they might get distracted and forget to join the ones they are interested in, missing out on the opportunity to contribute.
+
 A Slack plugin that reminds users about new channels that they are missing out on would maximise user engagement and help build the community.
+
 # Use cases
 Once the app is installed all users shall receive future reminders about new channels by default
+
 User is periodically informed about new channels they haven’t joined since last reminder
+
 A Slack user misses the creation of a new channel and the associated discussions.
+
 The user would appreciate a periodic reminder about channels created that they are not joined since the last reminder.
 The user shall be able to perform the following actions directly from the notification email with a single click
 view the contents of a channel not joined
@@ -14,7 +19,7 @@ view the contents of a channel not joined
 * to join all listed new channels
 * to disable future notifications
 
-The user shall be able to disable future channel reminders.
+## Disabling future channel reminders.
 
 Over time the slack user receives several reminders as new channels are created and no longers wants to receive more reminders
 
@@ -22,10 +27,11 @@ The user shall be able to disable future reminders by either
 * By clicking on a link in the reminder email or
 * By entering the feature settings and disabling notification
 
-To be able to configure future channel reminders
+## To be able to configure future channel reminders
+
 After the user has disabled reminders he might change his mind and want to enable reminders.
-The user enters the user feature settings and re-enables the reminders.
-The app will then immediately send a reminder of any new channels created since the last reminder was sent and continue the normal monitoring process.
+* The user enters the user feature settings and re-enables the reminders.
+* The app will then immediately send a reminder of any new channels created since the last reminder was sent and continue the normal monitoring process.
 
 # Admin Settings
 Reminder period
